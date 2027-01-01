@@ -1,17 +1,17 @@
 {
   "username": "Darshan3123",
-  "generated_at": "2026-12-31T14:31:26Z",
+  "generated_at": "2027-01-01T14:57:15Z",
   "range": {
     "start": "2025-12-28",
-    "end": "2026-12-31"
+    "end": "2027-01-01"
   },
-  "total_contributions": 355,
-  "active_days": 156,
+  "total_contributions": 356,
+  "active_days": 157,
   "avg_per_active_day": 2.3,
   "current_streak": {
-    "length": 20,
+    "length": 21,
     "start": "2026-12-11",
-    "end": "2026-12-30"
+    "end": "2026-12-31"
   },
   "longest_streak": {
     "length": 55,
@@ -73,7 +73,11 @@
     },
     {
       "month": "2026-12",
-      "total": 28
+      "total": 29
+    },
+    {
+      "month": "2027-01",
+      "total": 0
     }
   ],
   "days": [
@@ -1919,6 +1923,11 @@
     },
     {
       "date": "2026-12-31",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2027-01-01",
       "count": 0,
       "level": 0
     }
